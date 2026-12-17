@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://www.sesum.no/produkt/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -253,13 +253,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/egg-storrelse-m-18pk-prima.html</loc>
+    <loc>https://www.sesum.no/produkt/monster-ultra-white-500ml-boks.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/monster-ultra-white-500ml-boks.html</loc>
+    <loc>https://www.sesum.no/produkt/egg-storrelse-m-18pk-prima.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -367,13 +367,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/ekte-revet-ost-okonimipk-370g-tine.html</loc>
+    <loc>https://www.sesum.no/produkt/brokkoli-stk.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/brokkoli-stk.html</loc>
+    <loc>https://www.sesum.no/produkt/ekte-revet-ost-okonimipk-370g-tine.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -559,19 +559,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/coca-cola-zero-10x0-33l-boks.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.sesum.no/produkt/havregryn-lettkokte-1-2kg-urkraft.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/taco-spice-mix-3x25g-old-el-paso.html</loc>
+    <loc>https://www.sesum.no/produkt/coca-cola-zero-10x0-33l-boks.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -583,19 +577,25 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.sesum.no/produkt/taco-spice-mix-3x25g-old-el-paso.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.sesum.no/produkt/original-havsalt-190g-sorlandschips.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/taco-spice-mix-mild-28g-santa-maria.html</loc>
+    <loc>https://www.sesum.no/produkt/kjottdeig-14-400g-prima.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/kjottdeig-14-400g-prima.html</loc>
+    <loc>https://www.sesum.no/produkt/taco-spice-mix-mild-28g-santa-maria.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -631,13 +631,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/kyllingpalegg-naturell-80g-solvinge.html</loc>
+    <loc>https://www.sesum.no/produkt/kremflote-37-750ml-tine.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/kremflote-37-750ml-tine.html</loc>
+    <loc>https://www.sesum.no/produkt/kyllingpalegg-naturell-80g-solvinge.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -649,13 +649,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/skummet-melk-1l-tine.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://www.sesum.no/produkt/appelsiner-pr-kg.html</loc>
+    <lastmod>2026-08-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sesum.no/produkt/sukker-1kg-dansukker.html</loc>
+    <loc>https://www.sesum.no/produkt/skummet-melk-1l-tine.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>

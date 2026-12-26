@@ -5,7 +5,7 @@
  */
 (function () {
   var SUPABASE_URL = 'https://glpowwptzbokwtkbsnko.supabase.co';
-  var SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdscG93d3B0emJva3d0a2JzbmtvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjMyMDY1MDUsImV4cCI6MjA3ODc4MjUwNX0.NCuL94b5hbGybvYHhGhk3ePpYfNK3KwaONRmDAr0MvM';
+  var SUPABASE_ANON_KEY = 'sb_publishable_vqUYHNJIaXJgZHJ6gRqp1w_s-4ekpYW';
   var client = null;
 
   function getClient() {

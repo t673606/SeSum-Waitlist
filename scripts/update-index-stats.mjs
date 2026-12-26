@@ -6,7 +6,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'fs';
 
 const API = 'https://glpowwptzbokwtkbsnko.supabase.co/rest/v1/rpc/get_innsikter_stats';
-const KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdscG93d3B0emJva3d0a2JzbmtvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjMyMDY1MDUsImV4cCI6MjA3ODc4MjUwNX0.NCuL94b5hbGybvYHhGhk3ePpYfNK3KwaONRmDAr0MvM';
+const KEY = 'sb_publishable_vqUYHNJIaXJgZHJ6gRqp1w_s-4ekpYW';
 
 function fmt(n) {
   return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0');
